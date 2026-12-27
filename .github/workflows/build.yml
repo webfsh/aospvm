@@ -13,7 +13,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
+      - run: bash ci/build.sh
       - name: Install SDK packages
         run: |
           sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;30.0.16248370" "cmake;3.22.1" || \
